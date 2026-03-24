@@ -59,7 +59,7 @@ class FilePackerUnpacker
             }
 
             fos.close();
-            System.out.println("Packing Created Successfully");
+            System.out.println("Packing Completed Successfully");
         }
         
         else if(choice == 2)
